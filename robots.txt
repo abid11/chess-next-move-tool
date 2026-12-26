@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chess-next-move-tool.vercel.app/sitemap.xml
